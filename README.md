@@ -1,6 +1,6 @@
 # CS3_2Q_Samat_G5
 
-#Janine Chrisha M. Ducos
+# Janine Chrisha M. Ducos
 She is class number 21 of Samat. She likes to play instruments, crochet, sing, take pictures using her camera, talk to her friends, and more.
 She is also part of PCCS. Her past sections were Ruby, Champaca, and Samat.
 
