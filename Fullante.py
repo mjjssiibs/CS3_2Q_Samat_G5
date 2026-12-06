@@ -1,4 +1,4 @@
-'''Fullante, Philip Excailbur P.'''
+''' Fullante, Philip Excailbur P. '''
 class Student:
     def __init__(self, name, section, batch, age, grade):
         self.name = name
