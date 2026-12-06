@@ -36,7 +36,7 @@ while True:
         print("\n--- SEARCH STUDENT ---")
 
         name = input("Enter student name: ")
-        student = attendance.getByName(name)
+        student = attendance.getByName()
 
         if student is not None:
             print("\nStudent found!")
@@ -63,7 +63,7 @@ while True:
 
         name = input("Enter student name: ")
 
-        if attendance.removeByName(name):
+        if attendance.removeByName():
             print("Student successfully removed!")
         else:
             print("Student not found.")
