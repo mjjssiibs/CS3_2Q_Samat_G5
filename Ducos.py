@@ -1,5 +1,5 @@
 from Fullante import Student
-from PakU import Attendance
+from Sibal import Attendance
 
 attendance = Attendance()
 
