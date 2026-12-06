@@ -8,19 +8,19 @@ class Attendance:
 
     def getByName(self, name):
         for student in self.students:
-            if song.name.lower() == name.lower():
+            if student.name.lower() == name.lower():
                 return student
         return None
 
     def getAll(self):
-        return self.student
+        return self.students
 
     def removeByName(self, name):
         for student in self.students:
-            if song.name.lower() == name.lower():
+            if student.name.lower() == name.lower():
                 self.students.remove(student)
                 return True
         return False
 
     def count(self):
-        return len(self.student)
+        return len(self.students)
