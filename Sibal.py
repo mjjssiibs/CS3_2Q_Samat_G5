@@ -1,13 +1,13 @@
 ''' Sibal, Mathea Jasiel A.'''
 class Attendance:
-    def __init__(self, name):
+    def __init__(self):
         self.name = name
         self.students = []
 
     def add(self, student):
         self.students.append(student)
 
-    def getByName(self, name):
+    def getByName(self):
         for student in self.students:
             if student.name.lower() == name.lower():
                 return student
@@ -16,7 +16,7 @@ class Attendance:
     def getAll(self):
         return self.students
 
-    def removeByName(self, name):
+    def removeByName(self):
         for student in self.students:
             if student.name.lower() == name.lower():
                 self.students.remove(student)
