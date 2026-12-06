@@ -1,7 +1,6 @@
-''' Sibal, Mathea Jasiel A.'''
+# Sibal, Mathea Jasiel A.
 class Attendance:
     def __init__(self):
-        self.name = name
         self.students = []
 
     def add(self, student):
