@@ -1,4 +1,4 @@
-''' Ducos, Janine Chrisha M. '''
+# Ducos, Janine Chrisha M.
 from Fullante import Student
 from Sibal import Attendance
 
