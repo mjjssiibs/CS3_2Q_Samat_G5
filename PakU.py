@@ -1,4 +1,4 @@
-class Playlist:
+class Attendance:
     def __init__(self, name):
         self.name = name
         self.students = []
