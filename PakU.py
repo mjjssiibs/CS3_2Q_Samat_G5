@@ -6,7 +6,7 @@ class Attendance:
     def add(self, student):
         self.students.append(student)
 
-    def getByTitle(self, name):
+    def getByName(self, name):
         for student in self.students:
             if song.name.lower() == name.lower():
                 return student
@@ -15,7 +15,7 @@ class Attendance:
     def getAll(self):
         return self.student
 
-    def removeByTitle(self, name):
+    def removeByName(self, name):
         for student in self.students:
             if song.name.lower() == name.lower():
                 self.students.remove(student)
